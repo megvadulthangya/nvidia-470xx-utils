@@ -1,0 +1,33 @@
+build:           linux74-nvidia-470xx
+driver:          470xx
+variant:         normal
+kernel:          unknown
+nvidia version:  unknown
+status:          failed
+log path:        /build/sources/nvidia-470xx/normal-kernels/linux74-nvidia-470xx/src/nvidia/470.256.02/build/make.log
+log size:        39304 bytes
+log lines:       834
+build dir:       /build/sources/nvidia-470xx/normal-kernels/linux74-nvidia-470xx
+raw log:         make.log.zst
+
+errors:          9
+warnings clean:  1  (unique: 1)
+warnings noise:  0  (unique: 0)
+suspicious:      0  (unique: 0)
+modules on disk: 0  [—]
+log MODPOST:     no
+log cached:      no
+
+=== Top clean warning groups ===
+       1  warning: ignoring return value of 'refcount_sub_and_test' declared with attribute 'warn_unused_result' [-Wunused-result]
+
+=== Error excerpt (first 20) ===
+807: nvidia-drm/nvidia-drm-crtc.c:443:6: error: ‘const struct drm_plane_funcs’ has no member named ‘reset’
+811: nvidia-drm/nvidia-drm-crtc.c:443:31: error: ‘drm_atomic_helper_plane_reset’ undeclared here (not in a function); did you mean ‘drm_atomic_helper_page_flip’?
+815: nvidia-drm/nvidia-drm-crtc.c:561:6: error: ‘struct drm_crtc_funcs’ has no member named ‘reset’
+819: nvidia-drm/nvidia-drm-crtc.c:561:31: error: ‘drm_atomic_helper_crtc_reset’ undeclared here (not in a function); did you mean ‘drm_atomic_helper_check_modeset’?
+823: make[4]: *** [/usr/lib/modules/7.4.0-rc4-1-MANJARO/build/scripts/Makefile.build:290: nvidia-drm/nvidia-drm-crtc.o] Error 1
+825: make[3]: *** [/usr/lib/modules/7.4.0-rc4-1-MANJARO/build/Makefile:2244: .] Error 2
+826: make[2]: *** [/usr/lib/modules/7.4.0-rc4-1-MANJARO/build/Makefile:248: __sub-make] Error 2
+828: make[1]: *** [Makefile:248: __sub-make] Error 2
+830: make: *** [Makefile:90: modules] Error 2

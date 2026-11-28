@@ -1,0 +1,9 @@
+807: nvidia-drm/nvidia-drm-crtc.c:443:6: error: ‘const struct drm_plane_funcs’ has no member named ‘reset’
+811: nvidia-drm/nvidia-drm-crtc.c:443:31: error: ‘drm_atomic_helper_plane_reset’ undeclared here (not in a function); did you mean ‘drm_atomic_helper_page_flip’?
+815: nvidia-drm/nvidia-drm-crtc.c:561:6: error: ‘struct drm_crtc_funcs’ has no member named ‘reset’
+819: nvidia-drm/nvidia-drm-crtc.c:561:31: error: ‘drm_atomic_helper_crtc_reset’ undeclared here (not in a function); did you mean ‘drm_atomic_helper_check_modeset’?
+823: make[4]: *** [/usr/lib/modules/7.4.0-rc4-1-MANJARO/build/scripts/Makefile.build:290: nvidia-drm/nvidia-drm-crtc.o] Error 1
+825: make[3]: *** [/usr/lib/modules/7.4.0-rc4-1-MANJARO/build/Makefile:2244: .] Error 2
+826: make[2]: *** [/usr/lib/modules/7.4.0-rc4-1-MANJARO/build/Makefile:248: __sub-make] Error 2
+828: make[1]: *** [Makefile:248: __sub-make] Error 2
+830: make: *** [Makefile:90: modules] Error 2
