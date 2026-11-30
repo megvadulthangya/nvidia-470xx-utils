@@ -112,6 +112,6 @@ jobs:
           git -C "$TARGET_DIR" \
             -c user.name="github-actions[bot]" \
             -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -m "Sync Debian 390xx patchset from Salsa (${SOURCE_SHA:0:12})"
+            commit -m "Sync Debian 470xx patchset from Salsa (${SOURCE_SHA:0:12})"
 
           git -C "$TARGET_DIR" push origin HEAD:refs/heads/debian-state
