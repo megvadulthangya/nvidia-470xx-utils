@@ -277,6 +277,7 @@ _debian_patches=(
     use-kbuild-flags.patch
     conftest-prefer-arch-headers.patch
     0092-fix-refcount-sub-and-test-warn-unused-result.patch
+    470xx-drm-atomic-state-create-callbacks.patch
 )
 
 # =============================================================================
@@ -309,7 +310,7 @@ sha256sums=('3b017d461420874dc9cce8e31ed3a03132a80e057d0275b5b4e1af8006f13618'
             'c5aa7b8abe69e72bfdc6b9ee8afbfd350bcc557e894558f2e6e4087fa9aa0dd8'
             '1d053c5078387021338cfc3a732bed61be1a20a549775573788e9134775c8149'
             'd6451862deb695bb0447f3b7cd6268f73e81168c10e2c10597ff3fa01349b1de'
-            'cdbc31e4c5f95b3e0c27329faa886a2111a9621078b27b8d888c8c6ab57e2670'
+            'fe07b89c7dab86055aa4bedc66ef79e47ebccfd19670bf8c7332f25a1477fc0b'
             'cd2b1dad6af656b0c2fad60e68b418aff2d99ed339b6496effd2082799f80d43'
             '334d938c07dca38af579d1d140af925593e0b0d144fa60f697730a2323ea7155'
             '283e5e9e5e08cf07e81eee47f81a07ac019f569c7678b328344ed69177337a9a'
@@ -367,7 +368,8 @@ sha256sums=('3b017d461420874dc9cce8e31ed3a03132a80e057d0275b5b4e1af8006f13618'
             'db532b230e1ba576bb9fe292f21d9d0ea42792d43ce9bbc7445f2911b229378b'
             '6abefc180fa093ff05c3f71743145f0294758b20fe345762faf9201b31872788'
             '46df2430ab2df4b13f22c3f1551683ec1265820c87197e907f09ab8c26963715'
-            '7b2a0f93882d5174efd42068e2bda9ff840adbc918346d57839cb8b25ac099e4')
+            '7b2a0f93882d5174efd42068e2bda9ff840adbc918346d57839cb8b25ac099e4'
+            '906e4644fee87e46ec23cd86b358b7c41d2f1376211c48b6bfcfe7c0436d23b9')
 
 # =============================================================================
 # SYMLINK GENERÁTOR
