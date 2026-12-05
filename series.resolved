@@ -60,3 +60,4 @@ conftest-prefer-arch-headers.patch
 470xx-msr-rdmsrq-compat.patch
 470xx-procfs-next-compat.patch
 470xx-dma-fence-init-flags.patch
+470xx-drm-connector-create-state.patch
