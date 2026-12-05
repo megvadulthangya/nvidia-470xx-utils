@@ -280,6 +280,7 @@ _debian_patches=(
     470xx-drm-atomic-state-create-callbacks.patch
     470xx-msr-rdmsrq-compat.patch
     470xx-procfs-next-compat.patch
+    470xx-dma-fence-init-flags.patch
 )
 
 # =============================================================================
@@ -312,7 +313,7 @@ sha256sums=('3b017d461420874dc9cce8e31ed3a03132a80e057d0275b5b4e1af8006f13618'
             'c5aa7b8abe69e72bfdc6b9ee8afbfd350bcc557e894558f2e6e4087fa9aa0dd8'
             '1d053c5078387021338cfc3a732bed61be1a20a549775573788e9134775c8149'
             'd6451862deb695bb0447f3b7cd6268f73e81168c10e2c10597ff3fa01349b1de'
-            'b5e10cc93614adbf2f1a5c24fe661deb8c9d3ad604dff513879bafa93b460dcf'
+            '290cb0c833fb788164dcacc4c9cebfbc4f1ba7c6d00e4722f0677deb18b8de48'
             'cd2b1dad6af656b0c2fad60e68b418aff2d99ed339b6496effd2082799f80d43'
             '334d938c07dca38af579d1d140af925593e0b0d144fa60f697730a2323ea7155'
             '283e5e9e5e08cf07e81eee47f81a07ac019f569c7678b328344ed69177337a9a'
@@ -372,8 +373,9 @@ sha256sums=('3b017d461420874dc9cce8e31ed3a03132a80e057d0275b5b4e1af8006f13618'
             '46df2430ab2df4b13f22c3f1551683ec1265820c87197e907f09ab8c26963715'
             '7b2a0f93882d5174efd42068e2bda9ff840adbc918346d57839cb8b25ac099e4'
             '906e4644fee87e46ec23cd86b358b7c41d2f1376211c48b6bfcfe7c0436d23b9'
-            '87bd4fb929c74a96fa01163440c34fa75c5188d996dd9366407a41756801bae5'
-            '9542d3e44a2f012641cddbbe20dd51f233ff5db315562e1128416772e3da3668')
+            '870b307732e857f3c583b314ce3aa42e4d9b3062b27ac39ac27be2b47eac4cd6'
+            'dab2e7581d250e5e9ecc0632375e3727ae54fc2d65da66ee3b7d2d05bbe4381e'
+            'f3062c2db623cb0688e3cf7aeee8feb2adbc33e92cfb14cd290799dded8c8683')
 
 # =============================================================================
 # SYMLINK GENERÁTOR

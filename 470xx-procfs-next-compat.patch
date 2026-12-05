@@ -340,7 +340,8 @@ diff --git a/nvidia/nv-procfs.c b/nvidia/nv-procfs.c
 -    .NV_PROC_OPS_READ    = seq_read,
 -    .NV_PROC_OPS_WRITE   = nv_procfs_write_suspend_depth,
 -    .NV_PROC_OPS_LSEEK   = seq_lseek,
-     .NV_PROC_OPS_RELEASE = single_release,
+-    .NV_PROC_OPS_RELEASE = single_release
++    .NV_PROC_OPS_RELEASE = single_release,
 +#endif
 +    .NV_PROC_OPS_READ    = NV_PROC_OPS_READ_CALLBACK(nv_procfs_show_suspend_depth),
 +    .NV_PROC_OPS_WRITE   = nv_procfs_write_suspend_depth,
@@ -388,7 +389,8 @@ diff --git a/nvidia/nv-procfs.c b/nvidia/nv-procfs.c
 -    .NV_PROC_OPS_READ    = seq_read,
 -    .NV_PROC_OPS_WRITE   = nv_procfs_write_suspend,
 -    .NV_PROC_OPS_LSEEK   = seq_lseek,
-     .NV_PROC_OPS_RELEASE = single_release,
+-    .NV_PROC_OPS_RELEASE = single_release
++    .NV_PROC_OPS_RELEASE = single_release,
 +#endif
 +    .NV_PROC_OPS_READ    = NV_PROC_OPS_READ_CALLBACK(nv_procfs_show_suspend),
 +    .NV_PROC_OPS_WRITE   = nv_procfs_write_suspend,
