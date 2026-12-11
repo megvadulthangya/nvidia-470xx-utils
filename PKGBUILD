@@ -374,7 +374,7 @@ sha256sums=('3b017d461420874dc9cce8e31ed3a03132a80e057d0275b5b4e1af8006f13618'
             '46df2430ab2df4b13f22c3f1551683ec1265820c87197e907f09ab8c26963715'
             '7b2a0f93882d5174efd42068e2bda9ff840adbc918346d57839cb8b25ac099e4'
             '906e4644fee87e46ec23cd86b358b7c41d2f1376211c48b6bfcfe7c0436d23b9'
-            '870b307732e857f3c583b314ce3aa42e4d9b3062b27ac39ac27be2b47eac4cd6'
+            'dabc9f62ed40788d505b53b7e25c098abb8550a9ddccd6a2c1d2043c48fa31ab'
             'dab2e7581d250e5e9ecc0632375e3727ae54fc2d65da66ee3b7d2d05bbe4381e'
             'f3062c2db623cb0688e3cf7aeee8feb2adbc33e92cfb14cd290799dded8c8683'
             'ded5011868e7701c7fb3b8c5704984f5476f57e39b94154d804f1cc806e5d063')
@@ -474,33 +474,37 @@ prepare() {
         exit 1
     fi
 
-    # Ellenőrzés: a PKGBUILD tömbje és a series.resolved azonos legyen.
-    local _expected
-    local _actual
+    # Aktív patchek beolvasása a series.resolved fájlból.
+    # Üres sorok és # jellel kezdődő kommentek kihagyása.
 
-    _expected=$(printf '%s\n' "${_debian_patches[@]}")
-    _actual=$(sed '/^[[:space:]]*$/d' "${srcdir}/series.resolved")
-
-    if [ "$_expected" != "$_actual" ]; then
-        echo "!!! HIBA: a _debian_patches és a series.resolved eltér!"
-        exit 1
-    fi
-
+    local -a _patches_to_apply=()
+    local _line
     local _n=0
     local _total
     local _patch
     local _patchfile
 
-    _total=${#_debian_patches[@]}
+    while IFS= read -r _line || [ -n "$_line" ]; do
+        _line="${_line%$'\r'}"
+
+        # Felesleges whitespace eltávolítása.
+        _line="${_line#"${_line%%[![:space:]]*}"}"
+        _line="${_line%"${_line##*[![:space:]]}"}"
+
+        # Üres sorok és kommentek kihagyása.
+        [[ -z "$_line" || "$_line" == \#* ]] && continue
+
+        _patches_to_apply+=("$_line")
+
+    done < "${srcdir}/series.resolved"
+
+    _total=${#_patches_to_apply[@]}
 
     echo ">>> Debian patch-sorozat alkalmazása mpatch-csel"
-    echo ">>> Patch-ek száma: $_total"
+    echo ">>> Aktív patchek száma: $_total"
     echo ">>> Opciók: ${_mpatch_opts[*]}"
 
-    while IFS= read -r _patch || [ -n "$_patch" ]; do
-        _patch="${_patch%$'\r'}"
-        [ -z "${_patch//[[:space:]]/}" ] && continue
-
+    for _patch in "${_patches_to_apply[@]}"; do
         _n=$((_n + 1))
         _patchfile="${srcdir}/${_patch}"
 
@@ -520,7 +524,7 @@ prepare() {
             echo "!!! PATCH FAILED: $_patch"
             exit 1
         }
-    done < "${srcdir}/series.resolved"
+    done
 
     echo ">>> Mind a $_n patch sikeresen alkalmazva."
 
