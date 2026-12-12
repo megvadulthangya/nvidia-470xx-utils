@@ -280,6 +280,7 @@ _debian_patches=(
     470xx-drm-atomic-state-create-callbacks.patch
     470xx-msr-rdmsrq-compat.patch
     470xx-procfs-next-compat.patch
+    470xx-procfs-stack-allocation-fix.patch
     470xx-dma-fence-init-flags.patch
     470xx-drm-connector-create-state.patch
 )
@@ -314,7 +315,7 @@ sha256sums=('3b017d461420874dc9cce8e31ed3a03132a80e057d0275b5b4e1af8006f13618'
             'c5aa7b8abe69e72bfdc6b9ee8afbfd350bcc557e894558f2e6e4087fa9aa0dd8'
             '1d053c5078387021338cfc3a732bed61be1a20a549775573788e9134775c8149'
             'd6451862deb695bb0447f3b7cd6268f73e81168c10e2c10597ff3fa01349b1de'
-            'b73a8e8c47ee05cf1aa822cde024842465678e3f54e75aee2fb4167dc2685ae2'
+            'f6942bfcfbcae2e60fac413289294b5a412407ca32335df5d16c4ac6ec537f53'
             'cd2b1dad6af656b0c2fad60e68b418aff2d99ed339b6496effd2082799f80d43'
             '334d938c07dca38af579d1d140af925593e0b0d144fa60f697730a2323ea7155'
             '283e5e9e5e08cf07e81eee47f81a07ac019f569c7678b328344ed69177337a9a'
@@ -376,6 +377,7 @@ sha256sums=('3b017d461420874dc9cce8e31ed3a03132a80e057d0275b5b4e1af8006f13618'
             '906e4644fee87e46ec23cd86b358b7c41d2f1376211c48b6bfcfe7c0436d23b9'
             'dabc9f62ed40788d505b53b7e25c098abb8550a9ddccd6a2c1d2043c48fa31ab'
             'dab2e7581d250e5e9ecc0632375e3727ae54fc2d65da66ee3b7d2d05bbe4381e'
+            'cce9cd17e7928f2839f963b97ee9c9b4613f6f3ecdd476b0b7c95f8a6fba4e79'
             'f3062c2db623cb0688e3cf7aeee8feb2adbc33e92cfb14cd290799dded8c8683'
             'ded5011868e7701c7fb3b8c5704984f5476f57e39b94154d804f1cc806e5d063')
 
