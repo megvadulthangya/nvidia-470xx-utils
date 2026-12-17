@@ -348,7 +348,7 @@ package_opencl-nvidia-470xx-debian-based() {
     create_links
 
     install -d "${pkgdir}/usr/share/licenses"
-    install -Dm644 LICENSE "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+    ln -s nvidia-utils "${pkgdir}/usr/share/licenses/opencl-nvidia"
 }
 
 # =============================================================================
@@ -369,7 +369,7 @@ package_nvidia-470xx-dkms-debian-based() {
         "${pkgdir}/usr/src/nvidia-${pkgver}"
 
     install -Dm644 LICENSE \
-        "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+        "${pkgdir}/usr/share/licenses/nvidia-470xx-dkms/LICENSE"
 }
 
 # =============================================================================
@@ -556,7 +556,7 @@ package_nvidia-470xx-utils-debian-based() {
 
     # License and documentation
     install -Dm644 LICENSE \
-        "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+        "${pkgdir}/usr/share/licenses/nvidia-utils/LICENSE"
     install -Dm644 README.txt \
         "${pkgdir}/usr/share/doc/nvidia/README"
     install -Dm644 NVIDIA_Changelog \
@@ -596,7 +596,7 @@ package_nvidia-470xx-utils-debian-based() {
 
     # sysusers
     install -Dm644 "${srcdir}/nvidia-470xx-utils.sysusers" \
-        "${pkgdir}/usr/lib/sysusers.d/${pkgname}.conf"
+        "${pkgdir}/usr/lib/sysusers.d/nvidia-470xx-utils.conf"
 
     # udev rules
     install -Dm644 "${srcdir}/nvidia-470xx.rules" \
@@ -604,7 +604,7 @@ package_nvidia-470xx-utils-debian-based() {
 
     # modprobe configuration
     install -Dm644 "${srcdir}/nvidia-470xx-utils.conf" \
-        "${pkgdir}/usr/lib/modprobe.d/${pkgname}.conf"
+        "${pkgdir}/usr/lib/modprobe.d/nvidia-470xx-utils.conf"
 
     # ALPM hook
     install -Dm644 "${srcdir}/90-nvidia-470xx-utils.hook" \
