@@ -62,3 +62,4 @@ conftest-prefer-arch-headers.patch
 470xx-procfs-stack-allocation-fix.patch
 470xx-dma-fence-init-flags.patch
 470xx-drm-connector-create-state.patch
+enable-drm-modeset-by-default.patch

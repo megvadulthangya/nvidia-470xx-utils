@@ -84,6 +84,7 @@ _debian_patches=(
     470xx-procfs-stack-allocation-fix.patch
     470xx-dma-fence-init-flags.patch
     470xx-drm-connector-create-state.patch
+    enable-drm-modeset-by-default.patch
 )
 
 # =============================================================================
@@ -116,7 +117,7 @@ sha256sums=('3b017d461420874dc9cce8e31ed3a03132a80e057d0275b5b4e1af8006f13618'
             'c5aa7b8abe69e72bfdc6b9ee8afbfd350bcc557e894558f2e6e4087fa9aa0dd8'
             '1d053c5078387021338cfc3a732bed61be1a20a549775573788e9134775c8149'
             'd6451862deb695bb0447f3b7cd6268f73e81168c10e2c10597ff3fa01349b1de'
-            'f6942bfcfbcae2e60fac413289294b5a412407ca32335df5d16c4ac6ec537f53'
+            '019328ef133fa81ce661e40ac18b2d551ee5667761ccff37e3f41583b637aa74'
             'cd2b1dad6af656b0c2fad60e68b418aff2d99ed339b6496effd2082799f80d43'
             '334d938c07dca38af579d1d140af925593e0b0d144fa60f697730a2323ea7155'
             '283e5e9e5e08cf07e81eee47f81a07ac019f569c7678b328344ed69177337a9a'
@@ -180,7 +181,8 @@ sha256sums=('3b017d461420874dc9cce8e31ed3a03132a80e057d0275b5b4e1af8006f13618'
             'dab2e7581d250e5e9ecc0632375e3727ae54fc2d65da66ee3b7d2d05bbe4381e'
             '79eb5e5da73dfc5c14ce4202ef5ec240d552fa4353875f9590aa2a6754c65be1'
             'f3062c2db623cb0688e3cf7aeee8feb2adbc33e92cfb14cd290799dded8c8683'
-            'ded5011868e7701c7fb3b8c5704984f5476f57e39b94154d804f1cc806e5d063')
+            'ded5011868e7701c7fb3b8c5704984f5476f57e39b94154d804f1cc806e5d063'
+            '81269c8fe15019bbb7b1f3dfae6e13263a789d33a457f2c5bc580914c0aab629')
 
 # =============================================================================
 # SYMLINK HELPERS
