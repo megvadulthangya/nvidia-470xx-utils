@@ -378,20 +378,20 @@ package_nvidia-470xx-utils-debian-based() {
     pkgdesc="NVIDIA 470xx drivers utilities"
     depends=('xorg-server' 'libglvnd' 'egl-wayland')
     optdepends=(
-        'nvidia-470xx-settings: configuration tool'
-        'xorg-server-devel: nvidia-xconfig'
-        "opencl-nvidia-470xx-debian-based: OpenCL support"
-    )
+    'nvidia-470xx-settings-debian-based: NVIDIA Settings configuration tool'
+    'xorg-server-devel: nvidia-xconfig'
+    'opencl-nvidia-470xx-debian-based: OpenCL support'
+    'lib32-nvidia-470xx-utils-debian-based: 32-bit application support'
+)
 
     provides=(
         'vulkan-driver'
         'opengl-driver'
         'nvidia-libgl'
         "nvidia-utils=${pkgver}"
-        "nvidia-470xx-utils=${pkgver}"
     )
 
-    conflicts=('nvidia-libgl' 'nvidia-utils')
+    conflicts=('nvidia-libgl' 'nvidia-utils' 'nvidia-470xx-utils')
     install="nvidia-470xx-utils.install"
 
     cd "${_pkg}"
