@@ -331,7 +331,7 @@ package_opencl-nvidia-470xx-debian-based() {
     pkgdesc="OpenCL implementation for NVIDIA"
     depends=('zlib')
     optdepends=('opencl-headers: headers necessary for OpenCL development')
-    provides=("opencl-nvidia=${pkgver}" 'opencl-driver')
+    provides=("opencl-nvidia=${pkgver}" 'opencl-driver' "opencl-nvidia-470xx=${pkgver}")
     conflicts=('opencl-nvidia' 'opencl-nvidia-470xx')
 
     cd "${_pkg}"
@@ -391,6 +391,7 @@ package_nvidia-470xx-utils-debian-based() {
         'opengl-driver'
         'nvidia-libgl'
         "nvidia-utils=${pkgver}"
+        "nvidia-470xx-utils=${pkgver}"
     )
 
     conflicts=('nvidia-libgl' 'nvidia-utils' 'nvidia-470xx-utils')

@@ -173,6 +173,7 @@ pkgname = nvidia-470xx-utils-debian-based
 	provides = opengl-driver
 	provides = nvidia-libgl
 	provides = nvidia-utils=470.256.02
+	provides = nvidia-470xx-utils=470.256.02
 	conflicts = nvidia-libgl
 	conflicts = nvidia-utils
 	conflicts = nvidia-470xx-utils
@@ -183,6 +184,7 @@ pkgname = opencl-nvidia-470xx-debian-based
 	optdepends = opencl-headers: headers necessary for OpenCL development
 	provides = opencl-nvidia=470.256.02
 	provides = opencl-driver
+	provides = opencl-nvidia-470xx=470.256.02
 	conflicts = opencl-nvidia
 	conflicts = opencl-nvidia-470xx
 
