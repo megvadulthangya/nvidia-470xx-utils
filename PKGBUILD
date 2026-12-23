@@ -9,7 +9,7 @@
 pkgbase=nvidia-470xx-utils-debian-based
 pkgname=('nvidia-470xx-utils-debian-based' 'opencl-nvidia-470xx-debian-based' 'nvidia-470xx-dkms-debian-based')
 pkgver=470.256.02
-pkgrel=3
+pkgrel=4
 arch=('x86_64')
 url="https://www.nvidia.com/"
 license=('custom')
@@ -110,7 +110,7 @@ source=(
 sha256sums=('3b017d461420874dc9cce8e31ed3a03132a80e057d0275b5b4e1af8006f13618'
             'f57d8e876dd88e6bb7796899f5d45674eb7f99cee16595f34c1bab7096abdeb3'
             'c2396f48835caf7ae60bc17e07eeaf142c8b7074d15d428d6c61d9e38373b8d8'
-            '813ea6e26b825caa4dadee2ec8f46906f9ba9c1fe960d3400dd0a6d2ba41f541'
+            '000acda468245ba3213239bec5dc5ef245f7b1bc19c7a903b96bca0acd277d6b'
             'd8d1caa5d72c71c6430c2a0d9ce1a674787e9272ccce28b9d5898ca24e60a167'
             'e30714f9b473d810c28763d067e0b85c75f86f23618d968b49b9d1fced9a1dd6'
             'aa3106f169f1640a9f73af1e7bf5346800eecb030078b646a860d4994d0e0992'
