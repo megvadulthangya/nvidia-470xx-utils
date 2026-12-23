@@ -1,0 +1,64 @@
+{
+  "driver_family": "470xx",
+  "source_repository": "megvadulthangya/nvidia-470xx-utils",
+  "source_branch": "aur-develop",
+  "source_sha": "83844e19d3725f93396bf0bf44b3b7e315a23f10",
+  "kernel_repository": "megvadulthangya/nvidia-470xx",
+  "kernel_branch": "develop",
+  "manjaro_branch": "testing",
+  "utils_pkgver": "470.256.02",
+  "utils_pkgrel": "4",
+  "kernel_matrix": [
+    {
+      "kernel": "linux-next",
+      "variant": "normal",
+      "package": "${_linuxprefix}-nvidia-470xx"
+    },
+    {
+      "kernel": "linux61",
+      "variant": "normal",
+      "package": "${_linuxprefix}-nvidia-470xx"
+    },
+    {
+      "kernel": "linux61-rt",
+      "variant": "rt",
+      "package": "${_linuxprefix}-nvidia-470xx"
+    },
+    {
+      "kernel": "linux612",
+      "variant": "normal",
+      "package": "${_linuxprefix}-nvidia-470xx"
+    },
+    {
+      "kernel": "linux612-rt",
+      "variant": "rt",
+      "package": "${_linuxprefix}-nvidia-470xx"
+    },
+    {
+      "kernel": "linux618",
+      "variant": "normal",
+      "package": "${_linuxprefix}-nvidia-470xx"
+    },
+    {
+      "kernel": "linux66",
+      "variant": "normal",
+      "package": "${_linuxprefix}-nvidia-470xx"
+    },
+    {
+      "kernel": "linux66-rt",
+      "variant": "rt",
+      "package": "${_linuxprefix}-nvidia-470xx"
+    },
+    {
+      "kernel": "linux73",
+      "variant": "normal",
+      "package": "${_linuxprefix}-nvidia-470xx"
+    },
+    {
+      "kernel": "linux74",
+      "variant": "normal",
+      "package": "${_linuxprefix}-nvidia-470xx"
+    }
+  ],
+  "run_started_utc": "2026-12-23T15:03:11.572159+00:00"
+}
